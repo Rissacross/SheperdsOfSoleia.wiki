@@ -5,4 +5,4 @@
 
 2) Then look behind the stairs, you can click on the poster
 
-3) The code is Survivalofthestrangest! 
+3) The code is "Survivalofthestrangest!" 
