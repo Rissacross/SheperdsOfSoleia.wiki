@@ -17,4 +17,4 @@ Current SOS deputies & admins for this wiki are:
 
 * sdfsf
 
-If you have any feedback tag one of them in the CB SOS channel. 
+If you have any feedback tag one of them in the CB SOS discord channel. 
