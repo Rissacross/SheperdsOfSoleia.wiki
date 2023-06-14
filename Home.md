@@ -1,6 +1,6 @@
 # Welcome to the Sheperds Of Soleia (SOS) wiki!
 
-Find all infos and documents regarding the Cyberbrokers faction Sheperds of Soleia (SOS) here.  
+Find all infos and documents regarding the Cyberbrokers faction Sheperds of Soleia (SOS) listed here.  
 
 
 
