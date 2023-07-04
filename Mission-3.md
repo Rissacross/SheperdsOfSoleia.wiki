@@ -1,0 +1,20 @@
+## Fortify Hangout
+Just click “check”, we have already finished this as a faction.
+
+## Investigate Rumors
+Look closely at the video in this tweet: https://twitter.com/CyberBrokers_/status/1671533442583138304?s=20
+The computer screen on the left side gives you the password.
+The code for bracer is: “payload”
+
+## Assignment Check-In
+Go to the SOS faction hideout: https://hyperfy.io/cyberbrokers-sos and talk to the Camm-E mech while logged in with your wallet to sign the guestbook.
+
+## Visit Fathom’s Edge
+Look around our faction hideout.
+The portal is on the left side right after you enter the hangar.
+Enter Fathom’s Edge and talk to the first mech you see there to get the password.
+The code for bracer is: “THE SECRETS OF THE DEPTHS”
+
+**Prepare Mech**
+You have to find and talk to the different Fathom mechs in Fathom’s Edge to get the clues for the code. Check out this google doc for an explanation for the solution: https://docs.google.com/spreadsheets/d/1CbdwDnBneBEZL8FAgIAuMIl9MbymAKlIL6-FnWTwBjY/edit#gid=0
+The code for bracer is: “LIE BELOW HERE”
