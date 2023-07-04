@@ -4,7 +4,7 @@
 3) go back to mission 2 in bracer and enter “authoritysechodoesnotalwaysspeakthetruth” as bracer code.
 
 
-Long version with explanation
+## Long version with explanation
 Mission 2 had two steps. To get the code for the bracer we had to first look outside the bracer to find the entry to Fallout Fields and guess the right equipment to bring with us. After that we had to go into Fallout Fields to solve a puzzle to get the code for the bracer.
 
 ### 1) Find the entry to fallout fields & get equipment
