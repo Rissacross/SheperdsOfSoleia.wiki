@@ -5,11 +5,13 @@
 
 
 ## Long version with explanation
-Mission 2 had two steps. To get the code for the bracer we had to first look outside the bracer to find the entry to Fallout Fields and guess the right equipment to bring with us. After that we had to go into Fallout Fields to solve a puzzle to get the code for the bracer.
+Mission 2 had two steps. 
+First we had to look outside the bracer to find the entry to Fallout Fields and find the right equipment to bring with us. After that we had to go into Fallout Fields to solve a puzzle to get the code for the bracer.
 
 ### 1) Find the entry to fallout fields & get equipment
 The first bracer text mentions the Wasteland live feed, which can be found on the bottom left of the Wasteland location page on the CB website:
 https://www.cyberbrokers.com/locations/waste-land
+
 
 Read those last two scrambled words backwards and you get “quantumstretch” and “/falloutfield”. 
 So first enter “/falloutfield” as command in discord and then “quantumstretch” as code.
