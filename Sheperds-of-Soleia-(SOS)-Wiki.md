@@ -4,7 +4,7 @@ The wiki of the Cyberbrokers faction Sheperds of Soleia (SOS). Find all guides f
 
 ## Current Mission Status
 This weeks faction competition requires as many players as possible.  
-Check the SOS-announc channel in discord for the newest instructions.
+Check the SOS-announce channel in the CB discord for the newest instructions.
 
 ## Mission Guides
 (Spoilers ahead!)
