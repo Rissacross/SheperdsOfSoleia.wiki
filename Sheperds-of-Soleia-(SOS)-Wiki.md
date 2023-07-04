@@ -3,6 +3,8 @@
 The wiki of the Cyberbrokers faction Sheperds of Soleia (SOS).  
 Find all guides for the Version Beta missions & other faction information here.
 
+![Shepherds_Of_Soleia](https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/31d3960b-6456-45a4-b940-22abb14896e9)
+
 ## Current Mission Status
 Mission 4 is a faction competition and requires as many players as possible!  
 Check the SOS-announce channel in the CB discord for the newest instructions.
