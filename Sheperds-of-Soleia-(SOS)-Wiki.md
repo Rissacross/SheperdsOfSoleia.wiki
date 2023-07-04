@@ -1,6 +1,6 @@
 # Welcome to the Sheperds Of Soleia (SOS) wiki!
 
-The wiki of the Cyberbrokers faction Sheperds of Soleia (SOS). Find all guides for the Version Beta missions & faction information here.
+The wiki of the Cyberbrokers faction Sheperds of Soleia (SOS). Find all guides for the Version Beta missions & other faction information here.
 
 
 
