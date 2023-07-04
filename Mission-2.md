@@ -22,7 +22,7 @@ After that we had to find different images/clues by choosing different brokers &
 
 Then we had to put all the collected clues together to find the final solution. You can find all the detailed steps we went through to solve this in this google sheet: [Mission 2 - Items](https://docs.google.com/spreadsheets/d/1bNNikZCllNBsmZMfXJkVjc7b1g0wXW10DS_fW8Q1V7o/edit?usp=sharing)
 
-**Overview over puzzle solution**
+### Overview Puzzle Solution
 
 ![SPOILER_image](https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/b6d7eaff-a00c-4f12-a079-cec021513d7f)
 
