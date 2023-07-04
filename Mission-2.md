@@ -30,5 +30,3 @@ Then we had to put all the collected clues together to find the final solution. 
 
 
 So the final codewort you can enter into the bracer is: “authoritysechodoesnotalwaysspeakthetruth”
-
-(If you want to solve the puzzle of step 2 by yourself for fun, Vo from WAY, made a “workbook sheet” for that: [Fallout Fields Puzzle Workbook](https://docs.google.com/spreadsheets/d/1wdJOiTQ82WPrNTgGHbELSLY8ig3Ua3SRN5ZhxCQVYBA/edit#gid=1301248547))
