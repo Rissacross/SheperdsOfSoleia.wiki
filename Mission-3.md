@@ -17,7 +17,7 @@ Enter Fathom’s Edge and talk to the first mech you see there to get the passwo
 
 The code for bracer is: “THE SECRETS OF THE DEPTHS”
 
-**Prepare Mech**
+### Prepare Mech
 You have to find and talk to the different Fathom mechs in Fathom’s Edge to get the clues for the code. Check out this google doc for an explanation for the solution: https://docs.google.com/spreadsheets/d/1CbdwDnBneBEZL8FAgIAuMIl9MbymAKlIL6-FnWTwBjY/edit#gid=0
 
 The code for bracer is: “LIE BELOW HERE”
