@@ -1,9 +1,11 @@
 # Welcome to the Sheperds Of Soleia (SOS) wiki!
 
-Find all infos and documents regarding the Cyberbrokers faction Sheperds of Soleia (SOS) listed here.  
+The wiki of the Cyberbrokers faction Sheperds of Soleia (SOS). Find all guides for the Version Beta mission here.
+
 
 
 ## Mission Guides
+(Spoilers ahead!)
 * [Mission 1 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-1)
 * [Mission 2 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-2)
 * [Mission 3 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-3)
