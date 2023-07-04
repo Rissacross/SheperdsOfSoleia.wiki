@@ -13,7 +13,7 @@ The first bracer text mentions the Wasteland live feed, which can be found on th
 https://www.cyberbrokers.com/locations/waste-land
 
 
-Read those last two scrambled words backwards and you get “quantumstretch” and “/falloutfield”. 
+Read the last two scrambled words backwards of the live feed and you get “quantumstretch” and “/falloutfield”. 
 So first enter “/falloutfield” as command in discord and then “quantumstretch” as code.
 
 
@@ -23,6 +23,7 @@ After that we had to find different images/clues by choosing different brokers &
 Then we had to put all the collected clues together to find the final solution. You can find all the detailed steps we went through to solve this in this google sheet: [Mission 2 - Items](https://docs.google.com/spreadsheets/d/1bNNikZCllNBsmZMfXJkVjc7b1g0wXW10DS_fW8Q1V7o/edit?usp=sharing)
 
 **Overview over puzzle solution**
+![](https://imgur.com/a/kqsZIfS)
 
 So the final codewort you can enter into the bracer is: “authoritysechodoesnotalwaysspeakthetruth”
 
