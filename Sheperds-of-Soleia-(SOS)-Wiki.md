@@ -3,7 +3,8 @@
 The wiki of the Cyberbrokers faction Sheperds of Soleia (SOS). Find all guides for the Version Beta missions & other faction information here.
 
 ## Current Mission Status
-This weeks faction competition requires as many players as possible. Check the SOS-announc channel in discord for the newest instructions.
+This weeks faction competition requires as many players as possible.  
+Check the SOS-announc channel in discord for the newest instructions.
 
 ## Mission Guides
 (Spoilers ahead!)
