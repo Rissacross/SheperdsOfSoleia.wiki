@@ -9,8 +9,8 @@ Find all infos and documents regarding the Cyberbrokers faction Sheperds of Sole
 * [Mission 3 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-3)
 
 ## Important Links
-* Faction Hideout
-* Official Version Beta Overview (CB website)
+* [Faction Hideout in Hyperfy](https://hyperfy.io/cyberbrokers-sos)
+* [Official Beta Missions Overview (CB website)](https://cyberbrokers.com/missions/beta)
 
 
 Current admin for this wiki is Rissacross.
