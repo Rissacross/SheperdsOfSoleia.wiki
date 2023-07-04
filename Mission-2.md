@@ -24,6 +24,7 @@ Then we had to put all the collected clues together to find the final solution. 
 
 **Overview over puzzle solution**
 ![Mission 2 Puzzle Solution](https://imgur.com/a/kqsZIfS)
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/kqsZIfS" data-context="false" ><a href="//imgur.com/a/kqsZIfS"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 So the final codewort you can enter into the bracer is: “authoritysechodoesnotalwaysspeakthetruth”
 
