@@ -1,5 +1,6 @@
 ## How do I choose deputies?
 This has already been done, you can just click on “check”.
+(The selected deputies are Merk, Rissacross & Qwerty)
 
 ## Search & Retrieve Solution
 
