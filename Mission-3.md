@@ -1,7 +1,7 @@
 ## Fortify Hangout
 Just click “check”, we have already finished this as a faction.
 
-## Investigate Rumors
+## Analyze Waste Land! 
 Look closely at the video in this tweet: https://twitter.com/CyberBrokers_/status/1671533442583138304?s=20
 The computer screen on the left side gives you the password.
 
