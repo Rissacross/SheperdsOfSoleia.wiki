@@ -13,6 +13,7 @@ Check the SOS-announce channel in the CB discord for the newest instructions.
 * [Mission 1 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-1)
 * [Mission 2 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-2)
 * [Mission 3 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-3)
+* [Mission 4 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-4)
 
 ## Important Links
 * [Faction Hideout in Hyperfy](https://hyperfy.io/cyberbrokers-sos)
