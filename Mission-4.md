@@ -1,0 +1,1 @@
+Mission 4 has been finished by our faction. This page will be updates soon, for now you can find all the information in the "sos-announce" channel in the CB discord.
