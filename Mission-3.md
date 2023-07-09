@@ -1,3 +1,5 @@
+<span style="color:blue">For a speedrun just follow the red instructions.</span>
+
 ## Fortify Hangout
 Just click “check”, we have already finished this as a faction.
 
