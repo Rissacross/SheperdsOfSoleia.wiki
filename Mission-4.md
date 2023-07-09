@@ -16,8 +16,7 @@ Missions 4 was a faction mission. Every depth level required a certain amount of
 
 After every finished depth level we got a new clue image which contained a 25x25 grid in the bottom left with some covered spots in it. (You can see these images yourself after every dive.) By adding all the covered spots from the 6 images in the same grid we get a QR code.
 
-![QR](https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/3a353f9f-9ce2-4bb5-82f9-d06cc7c82e0a)
-<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/3a353f9f-9ce2-4bb5-82f9-d06cc7c82e0a" width="48">
+<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/3a353f9f-9ce2-4bb5-82f9-d06cc7c82e0a" width="150">
 
 
 Scan the QR code and you get the final code "The Paradigm Pretense".
