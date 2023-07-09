@@ -17,7 +17,7 @@ The computer screen on the left side gives you the password.
 The code for bracer is: “payload”
 
 ### Assignment Check-In
-Go to the SOS faction hideout: https://hyperfy.io/cyberbrokers-sos and talk to the Camm-E mech while logged in with your wallet to sign the guestbook.
+Go to the SOS faction hideout: https://hyperfy.io/cyberbrokers-sos and talk to the Camm-E mech behind the bar while logged in with your wallet to sign the guestbook.
 
 ### Visit Fathom’s Edge
 Look around our faction hideout.
