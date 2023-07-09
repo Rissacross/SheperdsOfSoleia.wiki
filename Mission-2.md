@@ -1,4 +1,4 @@
-## Short Version 
+## Short Version / Speedrun
 1) use the “/falloutfield” command in discord
 2) enter “quantumstretch” as code & go in with a mech or broker of your choice
 3) go back to mission 2 in bracer and enter “authoritysechodoesnotalwaysspeakthetruth” as bracer code.
