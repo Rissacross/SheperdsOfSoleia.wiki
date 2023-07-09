@@ -1,9 +1,9 @@
 ## Short Version / Speedrun
-Fortify Hangout: Click Check
-Analzye Waste Land!: enter code "payload"
-Assignment Check-In: Go to: https://hyperfy.io/cyberbrokers-sos and talk to the mech behind the bar while logged in with your wallet to sign the guestbook.
-Visit Fathom’s Edge: enter code "“THE SECRETS OF THE DEPTHS”
-Prepere Mech: enter code "“LIE BELOW HERE”"
+* Fortify Hangout: Click Check
+* Analzye Waste Land!: enter code "payload"
+* Assignment Check-In: Go to: https://hyperfy.io/cyberbrokers-sos and talk to the mech behind the bar while logged in with your wallet to sign the guestbook.
+* Visit Fathom’s Edge: enter code "“THE SECRETS OF THE DEPTHS”
+* Prepere Mech: enter code "“LIE BELOW HERE”"
 
 
 ## Long version with explantions
