@@ -1,5 +1,5 @@
 ## Short Version / Speedrun
-* Fortify Hangout: Click Check
+* Fortify Hangout: Just click "check"
 * Analzye Waste Land!: enter code "payload"
 * Assignment Check-In: Go to: https://hyperfy.io/cyberbrokers-sos and talk to the mech behind the bar while logged in with your wallet to sign the guestbook.
 * Visit Fathom’s Edge: enter code "“THE SECRETS OF THE DEPTHS”
