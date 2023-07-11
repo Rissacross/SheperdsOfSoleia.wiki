@@ -18,7 +18,7 @@ You will see the brokers you own and some "extra" brokers for people who don't o
 2) Then look behind the stairs, you can click on the poster
 
 3) The code is "Survivalofthestrangest!"  
-<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/b84a0e64-4cb9-41d9-abe6-51e2a18fe443" width="400"> 
+<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/e639caeb-8fe9-4cae-8862-de8dd888373f" width="400"> 
 
 ## Set Mech (red)
 For mission 1 you can pick any mech you want.  
