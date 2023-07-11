@@ -19,7 +19,7 @@ Use one of your images from "Capture Inkwell's Intricacies" and add it as commen
 Use PixieBolt to create an image of your faction leader, in our case that would be Soleia. You can add Soleia to an image by pressing the "cd" button in PixieBolt.  
   
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/0339bf76-a027-4da7-a023-9554d8eb3940" width="400"> 
-<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/028a5fbc-d351-4f5d-bd5b-ab42219d0c94" width="400"> 
+<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/028a5fbc-d351-4f5d-bd5b-ab42219d0c94" width="350"> 
 
 ## Offering to Fates (blue)
 Simply post the image you created in "Chronicle Faction Leaders" in the #collaboration CB discord channel.
