@@ -1,5 +1,5 @@
 No puzzles in this mission, so down below are just the fastest ways to do all the tasks.  
-Mission 0 is a bit tedious, it gets way better after!
+Mission 0 is a bit tedious, it gets better after!
 
 ## Gather Faction Intel
 Click on the "main" button in the bracer -> click on "faction" button -> click all three faction buttons -> Go back to "Gather Faction Intel" -> click check
