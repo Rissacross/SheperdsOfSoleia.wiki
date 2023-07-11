@@ -1,10 +1,17 @@
-## How do I choose deputies?
-This has already been done, you can just click on “check”.
+You need to do all red mission, but only two of the three blue missions-
 
+## Pick Deputies (red)
+This has already been done, you can just click on “check”.
 (The selected deputies are Merk, Rissacross & Qwerty)
 
-## Search & Retrieve Solution
+## Share Progress (red)
+Just post any two messages in any of the mission categories channels in the CB discord (#collaborate and #faction-sos)
 
+## Set Broker Profile (red)
+For mission 1 you can pick any broker you want.  
+You will see the brokers you own and some "extra" brokers for people who don't own one.
+
+## Search & Retrieve (red)
 
 1) Showroom is in Monaverse https://monaverse.com/spaces/cyberbrokers?invite=TkRVeE1ESTBPQTp1cy8q
 
@@ -12,8 +19,23 @@ This has already been done, you can just click on “check”.
 
 3) The code is "Survivalofthestrangest!" 
 
-## Does it matter what mech or broker I pick in mission 1?
-No, it doesn’t matter in mission 1.
+## Set Mech (red)
+For mission 1 you can pick any mech you want.  
+You will see the brokers you own and some "extra" mechs for people who don't own one.
+
+## Zone Research (red)
+Read the linked story and answer a question about it.  
+Questions changes after every wrong answer, so if struggle with a questions, just enter a wrong answer and you will get a new questions.
+
+## Recruit (blue)
+Use the linked AR filter to create a video, then post that video as comment under the linked tweet. 
+
+## Scout Waste Land! (blue)
+Create 3 Waste Land! images in PixieBolt.  
+Prompt suggestion for speedrunners: "
+
+## Share Intel (blue)
+Comment one image created for "Scout Waste Land!" under the linked twitter post.
 
 
 
