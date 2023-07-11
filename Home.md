@@ -3,6 +3,8 @@
 The wiki of the Cyberbrokers faction Sheperds of Soleia (SOS).  
 Find all guides for the Version Beta missions & other faction information here.
 
+Current faction deputies: Merk, Rissacross & Qwerty.
+
 
 ## Current Mission Status
 Mission 5 is live.  
@@ -17,6 +19,7 @@ A desktop computer is most likely gonna be needed to solve mission 6.
 * [Mission 2 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-2)
 * [Mission 3 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-3)
 * [Mission 4 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-4)
+* [Mission 5 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-5)
 
 ## Important Links
 * [Faction Hideout in Hyperfy](https://hyperfy.io/cyberbrokers-sos)
