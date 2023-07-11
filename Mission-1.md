@@ -32,7 +32,7 @@ Use the linked AR filter to create a video, then post that video as comment unde
 
 ## Scout Waste Land! (blue)
 Create 3 Waste Land! images in PixieBolt.  
-Prompt suggestion for speedrunners: "
+Prompt suggestion for speedrunners: "amusement park, green fog, purple lights, old, eerie"
 
 ## Share Intel (blue)
 Comment one image created for "Scout Waste Land!" under the linked twitter post.
