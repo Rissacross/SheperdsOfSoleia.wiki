@@ -15,7 +15,7 @@ A desktop computer is most likely gonna be needed to solve mission 6.
 
 ## Mission Guides
 (Spoilers ahead!)
-* [Mission 1 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-1)
+* [Mission 0 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-0)
 * [Mission 2 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-2)
 * [Mission 3 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-3)
 * [Mission 4 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-4)
