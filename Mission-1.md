@@ -26,7 +26,7 @@ You will see the brokers you own and some "extra" mechs for people who don't own
 
 ## Zone Research (red)
 Read the linked story and answer a question about it.  
-Questions changes after every wrong answer, so if struggle with a questions, just enter a wrong answer and you will get a new questions.
+Questions changes after every wrong answer, so if you struggle with a questions, just enter a wrong answer and you will get a new questions.
 
 ## Recruit (blue)
 Use the linked AR filter to create a video, then post that video as comment under the linked tweet. 
