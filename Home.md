@@ -26,7 +26,7 @@ A desktop computer is most likely gonna be needed to solve mission 6.
 * [Faction Hideout in Hyperfy](https://hyperfy.io/cyberbrokers-sos)
 * [Official Beta Missions Overview (CB website)](https://cyberbrokers.com/missions/beta)
 
-![Shepherds_Of_Soleia](https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/31d3960b-6456-45a4-b940-22abb14896e9)
+![Shepherds_Of_Soleia](https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/31d3960b-6456-45a4-b940-22abb14896e9)  
 By Staff, by Compass, by Flame! 
 
 Current admin for this wiki is Rissacross.
