@@ -9,7 +9,7 @@ Current faction deputies: Merk, Rissacross & Qwerty.
 ## Current Mission Status
 Mission 5 is live, guide ready.  
 
-**Next week (mission 6) is another faction competition and we are going to need as many people as possible!**  
+**Next week (mission 6) is another faction competition and we are going to need as many people participating as possible!**  
 It starts on 17.07, Monday, 8pm CEST.  
 A desktop computer is most likely gonna be needed to solve mission 6.
 
