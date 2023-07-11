@@ -16,7 +16,7 @@ Go on the linked website and do three votes, easy.
 Use one of your images from "Capture Inkwell's Intricacies" and add it as comment to the CB tweet linked in the task.
 
 ## Chronicle Faction Leaders (blue)
-Use PixieBolt to create an image of your faction leader, in our case that would be Soleia. You can add Soleia to an image by pressing the "cd" button in PixieBolt.
+Use PixieBolt to create an image of your faction leader, in our case that would be Soleia. You can add Soleia to an image by pressing the "cd" button in PixieBolt.  
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/0339bf76-a027-4da7-a023-9554d8eb3940" width="400"> 
 
 ## Offering to Fates (blue)
