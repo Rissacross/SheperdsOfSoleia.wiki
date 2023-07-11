@@ -7,7 +7,8 @@ Find all guides for the Version Beta missions & other faction information here.
 ## Current Mission Status
 Mission 5 is live.  
 
-**Next week is another faction competition and we are going to need as many people as possible!** It starts on 17.07, Monday, 8pm CEST.  
+**Next week is another faction competition and we are going to need as many people as possible!**  
+It starts on 17.07, Monday, 8pm CEST.  
 A desktop computer is most likely gonna be needed to solve the mission.
 
 ## Mission Guides
