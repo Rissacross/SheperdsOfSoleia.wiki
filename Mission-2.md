@@ -1,18 +1,21 @@
 ## Short Version / Speedrun
 1) use the “/falloutfield” command in discord
-2) enter “quantumstretch” as code & go in with a mech or broker of your choice
-3) go back to mission 2 in bracer and enter “authoritysechodoesnotalwaysspeakthetruth” as bracer code.
+2) click "unlock", enter “quantumstretch” as code
+3) click "use mech" or "use broker", you can pick any broker or mech you like
+3) click "solve" and enter "authoritysechodoesnotalwaysspeakthetruth"
+3) go back to mission 2 in bracer and click "check"
 
 
 ## Long version with explanation
-Mission 2 had two steps. 
-First we had to look outside the bracer to find the entry to Fallout Fields and find the right equipment to bring with us. After that we had to go into Fallout Fields to solve a puzzle to get the code for the bracer.
+Mission 2 had two steps.  
+
+First we had to look outside the bracer to find the entry to Fallout Fields and find the right equipment to bring with us. After that we had to go into Fallout Fields to solve a puzzle to get the final code.
 
 ### 1) Find the entry to fallout fields & get equipment
 The first bracer text mentions the Wasteland live feed, which can be found on the bottom left of the Wasteland location page on the CB website:
-https://www.cyberbrokers.com/locations/waste-land
-
-
+https://www.cyberbrokers.com/locations/waste-land  
+<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/4e170111-32f1-46c4-9c32-77e576ebc516" width="250">  
+  
 Read the last two scrambled words backwards of the live feed and you get “quantumstretch” and “/falloutfield”. 
 So first enter “/falloutfield” as command in discord and then “quantumstretch” as code.
 
@@ -29,4 +32,6 @@ Then we had to put all the collected clues together to find the final solution. 
 ![SPOILER_image](https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/b6d7eaff-a00c-4f12-a079-cec021513d7f)
 
 
-So the final codewort you can enter into the bracer is: “authoritysechodoesnotalwaysspeakthetruth”
+So the final codewort you enter after clicking on "solve" is: “authoritysechodoesnotalwaysspeakthetruth”
+
+And then don't forget to go back to the bracer, click on "Mission 2" and then "check"
