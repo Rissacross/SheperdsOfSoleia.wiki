@@ -1,9 +1,9 @@
-## Short Version / Speedrun
+# Short Version / Speedrun
 
 1. Dive into all 5 depth levels with whatever broker or mech you want  
 1. Click on "solve" and enter the code "The Paradigm Pretense" 
 
-## Long version with explanation
+# Long version with explanation
 Missions 4 was a faction mission. Every depth level required a certain amount of people to dive into it to finish it. In addition every depth level had a preferred broker or mech stat, which could be concluded from the lore description of the depth level. Diving into a certain depth with the correct stat increased how much progress one dive contributed towards finishing a depth level.  
   
 For example diving into depth one with a 30 power mech made the progress bar for depth 1 go up faster then diving into it with a 15 power mech.
