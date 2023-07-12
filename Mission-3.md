@@ -17,18 +17,17 @@ The computer screen on the left side gives you the password.
 The code for bracer is: “payload”
 
 ### Assignment Check-In
-Go to the SOS faction hideout: https://hyperfy.io/cyberbrokers-sos and talk to the Camm-E mech behind the bar while logged in with your wallet to sign the guestbook.
-![2023-07-12 (3)](https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/faf908eb-7b3e-4eca-8bdf-a39fe4dc4339)
+Go to the SOS faction hideout: https://hyperfy.io/cyberbrokers-sos and talk to the Camm-E mech behind the bar while logged in with your wallet to sign the guestbook.  
+  
+<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/faf908eb-7b3e-4eca-8bdf-a39fe4dc4339" width="300">  
 
 
 ### Visit Fathom’s Edge
 Look around our faction hideout.
 The portal is on the left side right after you enter the hangar.  
   
-<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/4af7dd14-3c61-4be3-80d9-cce8ab219ef4" width="300">  
-
-
 Enter Fathom’s Edge and talk to the first mech you see there to get the password.  
+  
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/c97e2eb8-c593-42e2-bfdc-1438771682a9" width="300">  
 
 The code for bracer is: “THE SECRETS OF THE DEPTHS”
