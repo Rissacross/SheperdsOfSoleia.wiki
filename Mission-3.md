@@ -37,7 +37,7 @@ Every Fathom mech gives you a clue pointing to a certain Genesis Mech on Opensea
 For example clue one points to mech with id 694 and tells you to look it it's endurance number which is 12 and "L" is the 12th letter in the alphabet.
   
 Fathom mech hints & solutions  
-<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/cc1563c0-fa95-44f1-9faa-04e9a1205c32" width="600">  
+<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/cc1563c0-fa95-44f1-9faa-04e9a1205c32" width="650">  
  
   
 So the code for bracer is: “LIE BELOW HERE”
