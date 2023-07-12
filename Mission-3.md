@@ -59,4 +59,4 @@ So the code for bracer is: “LIE BELOW HERE”
 Create three images of Abyssia in Pixie Bolt.
 
 ## Upload Intel
-comment one of those three Abyssia images under the linked tweet
+Comment one of those three Abyssia images under the linked tweet
