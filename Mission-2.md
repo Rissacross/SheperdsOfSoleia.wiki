@@ -26,7 +26,7 @@ Then we had to put all the collected clues together to find the final solution. 
 
 (If you want to solve the puzzle by yourself for fun, Vo from WAY, made a “workbook sheet” for that: [Fallout Fields Puzzle Workbook](https://docs.google.com/spreadsheets/d/1wdJOiTQ82WPrNTgGHbELSLY8ig3Ua3SRN5ZhxCQVYBA/edit#gid=1301248547))
 
-## Overview Puzzle Solution
+### Overview Puzzle Solution
 
 In short there were two kinds of clues: crossword puzzles and the hints to solve them. Solving the crosswords correctly gave us certain letters and the order they are in. This led to the final code: "authoritysechodoesnotalwaysspeakthetruth”.  
 
