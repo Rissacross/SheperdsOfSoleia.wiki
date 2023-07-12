@@ -35,6 +35,12 @@ Use the linked AR filter to create a video, then post that video as comment unde
 Create 3 Waste Land! images in PixieBolt.  
 Prompt suggestion for speedrunners: "amusement park, green fog, purple lights, old, eerie"
 
+### How to use Pixie Bolt AI
+You can use Pixie Bolt AI in the CB discord in either the "#pixie-bolt-ai" channel or any of the five "#ai-create" channels.  
+Use the command "/dream" and then enter a description of the image you want as prompt.  
+You can find the detailed Pixie Bolt AI instructions here:  
+[Official Pixie Bolt AI Documentation ](https://docs.cyberbrokers.com/user-guide/pixie-bolt-ai/).
+
 ## Share Intel (blue)
 Comment one image created for "Scout Waste Land!" under the linked twitter post.
 
