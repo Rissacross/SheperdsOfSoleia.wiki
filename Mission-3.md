@@ -1,20 +1,27 @@
-## Short Version / Speedrun
+# Short Version / Speedrun
 * Fortify Hangout: Just click "check"
-* Analzye Waste Land!: enter code "payload"
+* Analzye Waste Land! Data: enter code "payload"
+* Investigate Rumors: read linked story, answer questions
 * Assignment Check-In: Go to: https://hyperfy.io/cyberbrokers-sos and talk to the mech behind the bar while logged in with your wallet to sign the guestbook.
 * Visit Fathom’s Edge: enter code "“THE SECRETS OF THE DEPTHS”
 * Prepare Mech: enter code "“LIE BELOW HERE”"
+* Map the Depths: create three Abyssia images in Pixie Bolt, prompt suggestion: "purple jellyfish, underwater, biofluorescence"
+* Upload Intel: comment one of those three Abyssia images under the linked tweet
 
 
 ## Long version with explantions
 ### Fortify Hangout
 Just click “check”, we have already finished this as a faction.
 
-### Analyze Waste Land! 
+### Analyze Waste Land! Data
 Look closely at the video in this tweet: https://twitter.com/CyberBrokers_/status/1671533442583138304?s=20
 The computer screen on the left side gives you the password.
 
 The code for bracer is: “payload”
+
+## Investigate Rumors
+Read the linked story and answer a question about it.
+Questions changes after every wrong answer, so if you struggle with a questions, just enter a wrong answer and you will get a new question.
 
 ### Assignment Check-In
 Go to the SOS faction hideout: https://hyperfy.io/cyberbrokers-sos and talk to the Camm-E mech behind the bar while logged in with your wallet to sign the guestbook.  
@@ -47,3 +54,9 @@ Fathom mech hints & solutions
  
   
 So the code for bracer is: “LIE BELOW HERE”
+
+### Map the Depths
+Create three images of Abyssia in Pixie Bolt.
+
+### Upload Intel
+comment one of those three Abyssia images under the linked tweet
