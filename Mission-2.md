@@ -28,7 +28,7 @@ Then we had to put all the collected clues together to find the final solution. 
 
 ### Overview Puzzle Solution
 
-In short there were two kinds of clues, crossword puzzles and the hints to solve them. Solving the crosswords correctly gave us certain letters and the order they are in. This led to the final code: "authoritysechodoesnotalwaysspeakthetruth”.  
+In short there were two kinds of clues: crossword puzzles and the hints to solve them. Solving the crosswords correctly gave us certain letters and the order they are in. This led to the final code: "authoritysechodoesnotalwaysspeakthetruth”.  
 
 ![SPOILER_image](https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/b6d7eaff-a00c-4f12-a079-cec021513d7f)  
   
