@@ -30,9 +30,8 @@ Then we had to put all the collected clues together to find the final solution. 
 
 ### Overview Puzzle Solution
 
-![SPOILER_image](https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/b6d7eaff-a00c-4f12-a079-cec021513d7f)
+In short there were two kinds of clues, crossword puzzles and the hints to solve them. Solving the crosswords correctly gave us certain letters and the order they are in. This led to the final code: "authoritysechodoesnotalwaysspeakthetruth”.  
 
-
-So the final codewort you enter after clicking on "solve" is: “authoritysechodoesnotalwaysspeakthetruth”
-
-And then don't forget to go back to the bracer, click on "Mission 2" and then "check"
+![SPOILER_image](https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/b6d7eaff-a00c-4f12-a079-cec021513d7f)  
+  
+So press "solve" enter the code ""authoritysechodoesnotalwaysspeakthetruth”, then go back to the Mission 2 in the bracer and press "check".
