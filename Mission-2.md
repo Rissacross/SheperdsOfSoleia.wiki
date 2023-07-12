@@ -14,14 +14,15 @@ First we had to look outside the bracer to find the entry to Fallout Fields and 
 ### 1) Find the entry to fallout fields & get equipment
 The first bracer text mentions the Wasteland live feed, which can be found on the bottom left of the Wasteland location page on the CB website:
 https://www.cyberbrokers.com/locations/waste-land  
+  
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/4e170111-32f1-46c4-9c32-77e576ebc516" width="250">  
   
-Read the last two scrambled words backwards of the live feed and you get “quantumstretch” and “/falloutfield”. 
-So first enter “/falloutfield” as command in discord and then “quantumstretch” as code.
+Read the last two scrambled words of the live feed backwards and you get “quantumstretch” and “/falloutfield”. 
+So first enter “/falloutfield” as command in the CB discord and then use “quantumstretch” as unlock code.
 
 
 ### 2) Find different puzzle pieces and solved the puzzle
-After that we had to find different images/clues by choosing different brokers & mechs in the settings to go into the Wasteland, for example an enforcer mech gave different clues then a nexus. Since we now already have the solution, you can go in with whatever broker or mech you want.
+After that we had to find the clues to solve the puzzle. Every member could only go into Fallout Fields once, but different kinds of brokers & mechs gave different clues. For example an enforcer mech gave different clues then a nexus mech. Since we now already have the solution, you can go in with whatever broker or mech you want.
 
 Then we had to put all the collected clues together to find the final solution. You can find all the detailed steps we went through to solve this in this google sheet: [Mission 2 - Items](https://docs.google.com/spreadsheets/d/1bNNikZCllNBsmZMfXJkVjc7b1g0wXW10DS_fW8Q1V7o/edit?usp=sharing)
 
