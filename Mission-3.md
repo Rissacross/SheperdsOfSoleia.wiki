@@ -32,7 +32,10 @@ You have to find and talk to the different Fathom mechs in Fathom’s Edge to ge
 Location of Fathom mechs  
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/95a3b183-b52a-4794-844c-65d71f0f2020" width="300">  
 <br>  
-Fatho mech hints & solutions  
+Every Fathom mech gives you a clue pointing to a certain Genesis Mech on Opensea and tells you which stat of that certain mech you need to look at. Then you take the number of that stat and turn it into a letter according to it's place in the alphabet.  
+For example clue one points to mech with id 694 and tells you to look it it's endurance number which is 12 and "L" is the 12th letter in the alphabet.
+  
+Fathom mech hints & solutions  
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/cc1563c0-fa95-44f1-9faa-04e9a1205c32" width="600">  
  
   
