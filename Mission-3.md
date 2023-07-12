@@ -27,10 +27,12 @@ Enter Fathom’s Edge and talk to the first mech you see there to get the passwo
 The code for bracer is: “THE SECRETS OF THE DEPTHS”
 
 ### Prepare Mech
-You have to find and talk to the different Fathom mechs in Fathom’s Edge to get the clues for the code. Check out this google doc for an explanation for the solution: https://docs.google.com/spreadsheets/d/1CbdwDnBneBEZL8FAgIAuMIl9MbymAKlIL6-FnWTwBjY/edit#gid=0  
+You have to find and talk to the different Fathom mechs in Fathom’s Edge to get the clues for the code.
   
+Location of Fathom mechs  
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/95a3b183-b52a-4794-844c-65d71f0f2020" width="300">  
 <br>  
+Fatho mech hints & solutions  
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/cc1563c0-fa95-44f1-9faa-04e9a1205c32" width="600">  
  
   
