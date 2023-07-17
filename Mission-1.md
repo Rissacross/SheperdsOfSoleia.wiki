@@ -15,9 +15,9 @@ You will see the brokers you own and some "extra" brokers for people who don't o
 
 ## Search & Retrieve (red)
 
-1) Showroom is in Monaverse https://monaverse.com/spaces/cyberbrokers?invite=TkRVeE1ESTBPQTp1cy8q
+1) Showroom is in Monaverse, go there https://monaverse.com/spaces/cyberbrokers?invite=TkRVeE1ESTBPQTp1cy8q
 
-2) Then look behind the stairs, you can click on the poster
+2) Then in the showroom look behind the stairs, you can click on the poster
 
 3) The code is "Survivalofthestrangest!"  
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/e639caeb-8fe9-4cae-8862-de8dd888373f" width="400"> 
