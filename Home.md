@@ -21,6 +21,7 @@ Current faction deputies: Merk, Rissacross & Qwerty.
 * [Mission 3 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-3)
 * [Mission 4 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-4)
 * [Mission 5 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-5)
+* [Mission 6 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-6)
 
 ## Important Links
 * [Faction Hideout in Hyperfy](https://hyperfy.io/cyberbrokers-sos)
