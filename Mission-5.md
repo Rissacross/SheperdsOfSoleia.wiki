@@ -2,7 +2,7 @@
   
 Mission 5 is really straightforward and easy, no puzzles. You only need to do the red missions and two of the four blue missions.  
   
-For speedrun this two are the fastest blue missions: ByteScribe Exchange & Contribute to the Collective.
+For speedrun these two are the fastest blue missions: ByteScribe Exchange & Contribute to the Collective.
 
 ## Talk To The Wind of Time (red)
 Read the linked story and answer a question about it. Questions changes after every wrong answer, so if struggle with a questions, just enter a wrong answer and you will get a new questions.
