@@ -5,7 +5,7 @@ Find all guides for the Version Beta missions & other faction information here.
 
 Current faction deputies: Merk, Rissacross & Qwerty.  
   
-<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/31d3960b-6456-45a4-b940-22abb14896e9" height="150">  
+<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/31d3960b-6456-45a4-b940-22abb14896e9" height="50">  
 
 ## Current Mission Status
 **Misssion 6 starting today and we are going to need as many people participating as possible!**  
