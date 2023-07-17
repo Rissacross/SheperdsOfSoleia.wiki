@@ -8,10 +8,12 @@ Current faction deputies: Merk, Rissacross & Qwerty.
 
 
 ## Current Mission Status
-**Misssion 6 starting today and we are going to need as many people participating as possible!**  
-* It starts on 17.07, Monday, 8pm CEST.  
-* A desktop computer is most likely gonna be needed to solve mission 6.
+**Mission 6 has started!**  
+* It's a faction competition, we need everyone! 
 * For the most up to date info check the SOS discord channels.
+* Mission 6 wiki page is a work in progress.
+* A desktop computer is most likely gonna be needed to solve mission 6.
+
 
 ## Mission Guides
 (Spoilers ahead!)
