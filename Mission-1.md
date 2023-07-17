@@ -19,7 +19,7 @@ You will see the brokers you own and some "extra" brokers for people who don't o
 
 2) Then in the showroom look behind the stairs, you can click on the poster
 
-3) The code is "Survivalofthestrangest!"  
+3) The code for the bracer is "Survivalofthestrangest!"  
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/e639caeb-8fe9-4cae-8862-de8dd888373f" width="400"> 
 
 ## Set Mech (red)
