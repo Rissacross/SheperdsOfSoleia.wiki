@@ -1,3 +1,6 @@
+<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/82a94224-ae86-4f11-9504-1ba39982418a" width="450">  
+
+
 # Short Version / Speedrun
 * Fortify Hangout: Just click "check"
 * Analzye Waste Land! Data: enter code "payload"
