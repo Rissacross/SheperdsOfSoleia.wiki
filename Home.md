@@ -1,7 +1,6 @@
 # Welcome to the Sheperds Of Soleia (SOS) wiki!
-<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/31d3960b-6456-45a4-b940-22abb14896e9" height="150">  
-  
-The wiki of the Cyberbrokers faction Sheperds of Soleia (SOS).  
+
+ The wiki of the Cyberbrokers faction Sheperds of Soleia (SOS).  
 Find all guides for the Version Beta missions & other faction information here.
 
 Current faction deputies: Merk, Rissacross & Qwerty.  
