@@ -15,7 +15,7 @@ You will see the brokers you own and some "extra" brokers for people who don't o
 
 ## Search & Retrieve (red)
 
-1) Showroom is in Monaverse, go there https://monaverse.com/spaces/cyberbrokers?invite=TkRVeE1ESTBPQTp1cy8q
+1) Showroom is in Monaverse, go there https://monaverse.com/spaces/cyberbrokers
 
 2) Then in the showroom look behind the stairs, you can click on the poster
 
