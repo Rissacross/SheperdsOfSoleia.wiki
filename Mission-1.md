@@ -1,4 +1,6 @@
-You need to do all red mission, but only two of the three blue missions-
+<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/3d8ab334-48f9-404b-8e7f-3efd92c18c7e" width="400">  
+  
+You need to do all red mission, but only two of the three blue missions.
 
 ## Pick Deputies (red)
 This has already been done, you can just click on “check”.
