@@ -26,7 +26,8 @@ Current faction deputies: Merk, Rissacross & Qwerty.
 * [Faction Hideout in Hyperfy](https://hyperfy.io/cyberbrokers-sos)
 * [Official Beta Missions Overview (CB website)](https://cyberbrokers.com/missions/beta)
 
-<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/31d3960b-6456-45a4-b940-22abb14896e9" height="100"> 
+<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/31d3960b-6456-45a4-b940-22abb14896e9" height="100">  
+  
 By Staff, by Compass, by Flame! 
 
 Current admin for this wiki is Rissacross.
