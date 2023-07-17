@@ -1,3 +1,6 @@
+<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/bc5d415b-0381-4068-8da9-435cba514163" width="450">  
+
+
 # Short Version / Speedrun
 
 1. Dive into all 5 depth levels with whatever broker or mech you want  
