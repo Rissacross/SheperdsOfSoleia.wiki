@@ -1,17 +1,62 @@
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/357f0454-6be1-4866-9749-7d9c85c869b0" width="450">  
   
- 
+# Short Version / Speedrun
+
+1) Open Mission 6 in bracer, click on "Find the Veiled Volumes"
+2) Click on "check" and enter the code "ORIGIN CODE HIDES TRUTH". Done.
+
+# Long Version with explanation
+
+Mission 6 was a faction mission, which we had to solve together.  
+It was a complex puzzle with all clues hidden in the Inkwell Hyperfy space: https://hyperfy.io/inkwell/dayzero  
   
- 
-**Mission has started, this page is a work in progress.**
+Carltarl made a great summary in the discord, so I'm using that here and adding the solutions we found.
 
-Most up to date information is in the SOS faction channels in the CB discord.
+### There were 20 Book Pages
+12  from book on lectern in main room had 12.  Click book, see page on other lectern in room.  Clock was clue that they changed every 5 minutes.
+7 from alcoves that were token gated to different Broker Talent/Mech Model icons.  Brought you to hidden room with book you could click.  There was no Nexus Mech required, highest was Lupis.
+1 from turning being killed in PvP match.  Showed on lectern in main room after dying.
 
-### Some Basic Information
+### Three were 50 Talent icons
+12 on pedestals in center of room
+38 in bookcases on 1st and 2nd floor
+Each provided a set of word pairs
+Only needed 28 of the word pairs (mostly in bookcases) for the common Talents
+Rest of Talents were duplicate mixings of those word pairs
+
+### Book Page Solve
+Each word pair was only found on a single page of the book
+Draw lines between each word pair on the book page
+multiple lines turned into visual letters
+Each Book Page had a letters, so the code was 20 characters
+You can see how we put this together here: https://docs.google.com/spreadsheets/d/1-pdOxm-n7rQnOFk0slPBL8ydIr_6Ztvt8t9gu95-iyA/edit#gid=238654244
+All the word pairs can be found in the other tabs of the sheet. 
+
+### Wings
+When entering the world you couldn't fly.  
+The alcove with the Leftover and Enforcer icon (default assets) had Wings on a pedestal.  Click to equip.  
+You could then fly
+
+### Book Text
+One of the alcoves has an additional book on a pedestal.  
+This gave you link to book text (Aristotle) so you could more easily find the word pairs on a page.
+
+### Sword
+Alcove with Enforcer, Mercenary, Assassin and Samuri Talents had sword on pedestal  
+Clicking enabled PvP enable option by talking to Librarian NPC in main room
+
+### Final Solve
+When someone was killed in PVP it unlocked the finale  
+Option when talking to Librarian NPC about Veiled Volumes  
+Alexandria Key on 39th bookcase  
+Enter 20 character code from book, taken to final hidden room  
+Click book on pedestal, get clue to use vigenere cipher with a keyword for final answer  
+Use final answer in Bracer  
   
-* Mission 6 sheet for collecting clues & organizing things: https://docs.google.com/spreadsheets/d/1-pdOxm-n7rQnOFk0slPBL8ydIr_6Ztvt8t9gu95-iyA/edit?usp=sharing  
-* enter the hyperfy world with this link: [https://hyperfyio/<world-name>/dayzero](https://hyperfy.io/inkwell/dayzero)  
+  
+And here is the cleaned up google sheet with all the clues in detail:
+https://docs.google.com/spreadsheets/d/1-pdOxm-n7rQnOFk0slPBL8ydIr_6Ztvt8t9gu95-iyA/edit?usp=sharing  
 
-<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/40d2854f-d0a6-4aaa-bfe8-218310eae2a0" width="450">  
+  
 
   
