@@ -65,7 +65,7 @@ Carltarl made a great summary in the discord, so I'm using mostly  that here and
 * Gives the final code ""ORIGIN CODE HIDES TRUTH", use in the bracer. 
   
   
-And here one more time the cleaned up google sheet with all the clues: [SOS Mission 6 Sheet](https://docs.google.com/spreadsheets/d/1L1URng_KEsuzt65PNo-5qnREarlMn5KonxjVQr3ceUY/edit?usp=sharing) 
+**And here one more time the cleaned up google sheet with all the clues: [SOS Mission 6 Sheet](https://docs.google.com/spreadsheets/d/1L1URng_KEsuzt65PNo-5qnREarlMn5KonxjVQr3ceUY/edit?usp=sharing) **
 
   
 
