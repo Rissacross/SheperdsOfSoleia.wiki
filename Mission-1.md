@@ -21,7 +21,7 @@ You will see the brokers you own and some "extra" brokers for people who don't o
 
 3) This code is "Survivalofthestrangest!", 
 
-4) go back to bracer, enter mission 1, click "search & retrieve", click "check" enter code.  
+4) go back to bracer, enter mission 1, click "search & retrieve", click "check", enter code.  
 
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/e639caeb-8fe9-4cae-8862-de8dd888373f" width="400"> 
 
