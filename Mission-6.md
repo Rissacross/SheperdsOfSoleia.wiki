@@ -62,7 +62,7 @@ Carltarl made a great summary in the discord, so I'm using mostly  that here and
 * Click book on pedestal, get clue to use vigenere cipher with a keyword for final answer. 
 * The vigenere key was the name of the broker on the picture "Ashera" since the clue said: "This broker is the key to a vignere cipher of the Book Code."
 * Use "Ashera" as vigenere key on book code ""OJPKZ NJOVL LZDLS LYYKH", use a site like this as help: ["Vigenere Cipher Tool"](https://www.dcode.fr/vigenere-cipher)
-* Gives the final code ""ORIGIN CODE HIDES TRUTH", use in the bracer. 
+* Gives the final code **"ORIGIN CODE HIDES TRUTH"**, use in the bracer. 
   
   
 **And here one more time the cleaned up google sheet with all the clues: [SOS Mission 6 Sheet](https://docs.google.com/spreadsheets/d/1L1URng_KEsuzt65PNo-5qnREarlMn5KonxjVQr3ceUY/edit?usp=sharing)**
