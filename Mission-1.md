@@ -17,9 +17,12 @@ You will see the brokers you own and some "extra" brokers for people who don't o
 
 1) Showroom is in Monaverse, go there https://monaverse.com/spaces/cyberbrokers
 
-2) Then in the showroom look behind the stairs, you can click on the poster
+2) Then in the showroom look behind the stairs, you can click on the poster. A code should appear.
 
-3) The code for the bracer is "Survivalofthestrangest!"  
+3) This code is "Survivalofthestrangest!", 
+
+4) go back to bracer, enter mission 1, click "search & retrieve", click "check" enter code.  
+
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/e639caeb-8fe9-4cae-8862-de8dd888373f" width="400"> 
 
 ## Set Mech (red)
