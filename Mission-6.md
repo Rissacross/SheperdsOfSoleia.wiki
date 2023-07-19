@@ -4,6 +4,8 @@
 
 1) Open Mission 6 in bracer, click on "Find the Veiled Volumes"
 2) Click on "check" and enter the code "ORIGIN CODE HIDES TRUTH". Done.
+  
+  
 
 # Long Version with explanation
 
@@ -13,22 +15,22 @@ It was a complex puzzle with all clues hidden in the Inkwell Hyperfy space: http
 Carltarl made a great summary in the discord, so I'm using that here and adding the solutions we found.
 
 ### There were 20 Book Pages
-12  from book on lectern in main room had 12.  Click book, see page on other lectern in room.  Clock was clue that they changed every 5 minutes.
-7 from alcoves that were token gated to different Broker Talent/Mech Model icons.  Brought you to hidden room with book you could click.  There was no Nexus Mech required, highest was Lupis.
-1 from turning being killed in PvP match.  Showed on lectern in main room after dying.
+12  from book on lectern in main room: Click book, see page on lectern on the other side of the room.  Clock was clue that they changed every 5 minutes.  
+7 from alcoves that were token gated to different Broker Talent/Mech Model icons: Having correct broker & talent brought you to a hidden room with a book you could click. There was no Nexus Mech required, highest was Lupis.  
+1 from being killed in PvP match. Showed on lectern in main room after dying.
 
 ### Three were 50 Talent icons
-12 on pedestals in center of room
-38 in bookcases on 1st and 2nd floor
-Each provided a set of word pairs
-Only needed 28 of the word pairs (mostly in bookcases) for the common Talents
+12 on pedestals in center of room  
+38 in bookcases on 1st and 2nd floor  
+Each provided a set of word pairs  
+Only needed 28 of the word pairs (mostly in bookcases) for the common Talents  
 Rest of Talents were duplicate mixings of those word pairs
 
 ### Book Page Solve
 Each word pair was only found on a single page of the book
 Draw lines between each word pair on the book page
 multiple lines turned into visual letters
-Each Book Page had a letters, so the code was 20 characters
+Each Book Page had a letter, so the code was 20 characters
 You can see how we put this together here: https://docs.google.com/spreadsheets/d/1-pdOxm-n7rQnOFk0slPBL8ydIr_6Ztvt8t9gu95-iyA/edit#gid=238654244
 All the word pairs can be found in the other tabs of the sheet. 
 
