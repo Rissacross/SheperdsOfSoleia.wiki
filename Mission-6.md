@@ -45,7 +45,7 @@ Carltarl made a great summary in the discord, so I'm using mostly  that here and
 * This gave you link to book text (Aristotle) so you could more easily find the word pairs on a page.
 
 ### Sword
-* Alcove with Enforcer, Mercenary, Assassin and Samuri Talents had sword on pedestal, equip it 
+* Alcove with Enforcer, Mercenary, Assassin and Samuri Talents had sword on pedestal, click to equip it 
 * When sword is equipped, talk to Librarian NPC in main room to enable pvp
 * Now you can get killed for the finale solve
 
