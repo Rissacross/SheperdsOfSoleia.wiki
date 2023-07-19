@@ -32,7 +32,7 @@ Carltarl made a great summary in the discord, so I'm using mostly  that here and
 * Draw lines between each word pair on the book page
 * multiple lines turned into visual letters
 * Each Book Page had a letter, so the code was 20 characters, the finally book code was "OJPKZ NJOVL LZDLS LYYKH"
-* You can see how we put this together here: [Word Pairs on Pages](https://docs.google.com/spreadsheets/d/1-pdOxm-n7rQnOFk0slPBL8ydIr_6Ztvt8t9gu95-iyA/edit#gid=238654244)  
+* You can see how we put this together here: [Word Pairs on Pages](https://docs.google.com/spreadsheets/d/1L1URng_KEsuzt65PNo-5qnREarlMn5KonxjVQr3ceUY/edit#gid=238654244)  
 * All the word pairs and where we found them can be found in the other tabs of the sheet. 
 
 ### Wings
