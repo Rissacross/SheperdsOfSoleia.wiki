@@ -13,6 +13,7 @@ It was a complex puzzle with all clues hidden in the Inkwell Hyperfy space: http
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/3cdb9d45-2f6f-40ac-b553-e0e1f9fd8039" width="500">  
   
   
+  
 Carltarl made a great summary in the discord, so I'm using mostly  that here and adding the solutions we found.
 
 ### There were 20 Book Pages
@@ -60,7 +61,7 @@ Carltarl made a great summary in the discord, so I'm using mostly  that here and
 * Gives the final code ""ORIGIN CODE HIDES TRUTH", use in the bracer. 
   
   
-And here one more time the cleaned up google sheet with all the clues:[SOS Mission 6 Sheet](https://docs.google.com/spreadsheets/d/1L1URng_KEsuzt65PNo-5qnREarlMn5KonxjVQr3ceUY/edit?usp=sharing) 
+And here one more time the cleaned up google sheet with all the clues: [SOS Mission 6 Sheet](https://docs.google.com/spreadsheets/d/1L1URng_KEsuzt65PNo-5qnREarlMn5KonxjVQr3ceUY/edit?usp=sharing) 
 
   
 
