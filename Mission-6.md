@@ -15,7 +15,7 @@ It was a complex puzzle with all clues hidden in the Inkwell Hyperfy space: http
   
   
 Carltarl made a great summary in the discord, so I'm using mostly  that here and adding the solutions we found.
-
+<br>
 ### There were 20 Book Pages
 * 12  from book on lectern in main room: Click book, see page on lectern on the other side of the room.  Clock was clue that they changed every 5 minutes.  
 * 7 from alcoves that were token gated to different Broker Talent/Mech Model icons: Having correct broker & talent brought you to a hidden room with a book you could click.  
