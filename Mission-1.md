@@ -24,7 +24,7 @@ Enter code "Survivalofthestrangest!" in bracer, done
 
 2) Then in the showroom look behind the stairs, you can click on the poster. The code should appear.
 
-3) This code is "Survivalofthestrangest!", 
+3) This code is "Survivalofthestrangest!", go back the bracer, mission 1, search & retrieve & enter it
 
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/e639caeb-8fe9-4cae-8862-de8dd888373f" width="400"> 
 
