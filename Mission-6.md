@@ -51,7 +51,7 @@ Clicking enabled PvP enable option by talking to Librarian NPC in main room
 ### Final Solve
 * When someone was killed in PVP it unlocked the finale option when talking to Librarian NPC about Veiled Volumes  
 * There was a Alexandria Key on 39th bookcase, click on that  
-<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/a75f20be-212d-4cf0-8a37-d701f3e6bd29" width="450">    
+<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/a75f20be-212d-4cf0-8a37-d701f3e6bd29" width="450">      
 * Enter 20 character code from book "OJPKZ NJOVL LZDLS LYYKH", taken to final hidden room  
 * Click book on pedestal, get clue to use vigenere cipher with a keyword for final answer. 
 * The vigenere key was the name of the broker on the picture "Ashera"
