@@ -16,6 +16,12 @@ It was a complex puzzle with all clues hidden in the Inkwell Hyperfy space: http
   
 Carltarl made a great summary in the discord, so I'm using mostly  that here and adding the solutions we found.
 <br><br>
+
+### Wings
+* When entering the world you couldn't fly.  
+* The alcove with the Leftover and Enforcer icon (default assets) led to a secret room with Wings on a pedestal.  Click to equip.  
+* You could then fly 
+
 ### There were 20 Book Pages
 * 12  from book on lectern in main room: Click book, see page on lectern on the other side of the room.  Clock was clue that they changed every 5 minutes.  
 * 7 from alcoves that were token gated to different Broker Talent/Mech Model icons (click icon to enter). Having correct broker & talent brought you to a hidden room with a book you could click.  _Note: When you have the wings equiped, you can also glitch trough the main room walls and glitch into the rooms outside._
@@ -38,11 +44,6 @@ Carltarl made a great summary in the discord, so I'm using mostly  that here and
 * All the word pairs and where we found them can be found in the other tabs of the sheet. 
 
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/7cb269bc-dbca-4f65-a8ac-00a9fa073869" width="200"><br>  
-
-### Wings
-* When entering the world you couldn't fly.  
-* The alcove with the Leftover and Enforcer icon (default assets) had Wings on a pedestal.  Click to equip.  
-* You could then fly
 
 ### Book Text
 * One of the alcoves has an additional book on a pedestal.  
