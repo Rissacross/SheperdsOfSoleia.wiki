@@ -10,7 +10,7 @@
 # Long Version with explanation
 
 Mission 6 was a faction mission, which we had to solve together.  
-It was a complex puzzle with all clues hidden in the Inkwell Hyperfy space: https://hyperfy.io/inkwell/dayzero  
+It was a complex puzzle with all clues hidden in the Inkwell Hyperfy space: https://hyperfy.io/inkwell  
   
 Carltarl made a great summary in the discord, so I'm using mostly  that here and adding the solutions we found.
 
