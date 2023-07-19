@@ -21,32 +21,32 @@ Carltarl made a great summary in the discord, so I'm using mostly  that here and
 * 1 from being killed in PvP match. Showed on lectern in main room after dying.
 
 ### There were 50 Talent icons
-12 on pedestals in center of room  
-38 in bookcases on 1st and 2nd floor  
-Each provided a set of word pairs  
-Only needed 28 of the word pairs (mostly in bookcases) for the common Talents  
-Rest of Talents were duplicate mixings of those word pairs
+* 12 on pedestals in center of room  
+* 38 in bookcases on 1st and 2nd floor  
+* Each provided a set of word pairs  
+* Only needed 28 of the word pairs (mostly in bookcases) for the common Talents  
+* Rest of Talents were duplicate mixings of those word pairs
 
 ### Book Page Solve
-Each word pair was only found on a single page of the book
-Draw lines between each word pair on the book page
-multiple lines turned into visual letters
-Each Book Page had a letter, so the code was 20 characters, the finally book code was "OJPKZ NJOVL LZDLS LYYKH"
-You can see how we put this together here: [Word Pairs on Pages](https://docs.google.com/spreadsheets/d/1-pdOxm-n7rQnOFk0slPBL8ydIr_6Ztvt8t9gu95-iyA/edit#gid=238654244)  
-All the word pairs and where we found them can be found in the other tabs of the sheet. 
+* Each word pair was only found on a single page of the book
+* Draw lines between each word pair on the book page
+* multiple lines turned into visual letters
+* Each Book Page had a letter, so the code was 20 characters, the finally book code was "OJPKZ NJOVL LZDLS LYYKH"
+* You can see how we put this together here: [Word Pairs on Pages](https://docs.google.com/spreadsheets/d/1-pdOxm-n7rQnOFk0slPBL8ydIr_6Ztvt8t9gu95-iyA/edit#gid=238654244)  
+* All the word pairs and where we found them can be found in the other tabs of the sheet. 
 
 ### Wings
-When entering the world you couldn't fly.  
-The alcove with the Leftover and Enforcer icon (default assets) had Wings on a pedestal.  Click to equip.  
-You could then fly
+* When entering the world you couldn't fly.  
+* The alcove with the Leftover and Enforcer icon (default assets) had Wings on a pedestal.  Click to equip.  
+* You could then fly
 
 ### Book Text
-One of the alcoves has an additional book on a pedestal.  
-This gave you link to book text (Aristotle) so you could more easily find the word pairs on a page.
+* One of the alcoves has an additional book on a pedestal.  
+* This gave you link to book text (Aristotle) so you could more easily find the word pairs on a page.
 
 ### Sword
-Alcove with Enforcer, Mercenary, Assassin and Samuri Talents had sword on pedestal  
-Clicking enabled PvP enable option by talking to Librarian NPC in main room
+* Alcove with Enforcer, Mercenary, Assassin and Samuri Talents had sword on pedestal  
+* Clicking enabled PvP enable option by talking to Librarian NPC in main room
 
 ### Final Solve
 * When someone was killed in PVP it unlocked the finale option when talking to Librarian NPC about Veiled Volumes  
