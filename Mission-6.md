@@ -17,7 +17,7 @@ Carltarl made a great summary in the discord, so I'm using mostly  that here and
 ### There were 20 Book Pages
 12  from book on lectern in main room: Click book, see page on lectern on the other side of the room.  Clock was clue that they changed every 5 minutes.  
 7 from alcoves that were token gated to different Broker Talent/Mech Model icons: Having correct broker & talent brought you to a hidden room with a book you could click. There was no Nexus Mech required, highest was Lupis.  
-You can see what we found in the hidden rooms here: [Alcoves/ Hidden Roms List](https://docs.google.com/spreadsheets/d/1L1URng_KEsuzt65PNo-5qnREarlMn5KonxjVQr3ceUY/edit#gid=1752768108)
+You can see what we found in the hidden rooms here: [Alcoves/ Hidden Roms List](https://docs.google.com/spreadsheets/d/1L1URng_KEsuzt65PNo-5qnREarlMn5KonxjVQr3ceUY/edit#gid=1752768108)  
 1 from being killed in PvP match. Showed on lectern in main room after dying.
 
 ### There were 50 Talent icons
