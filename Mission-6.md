@@ -15,7 +15,7 @@ It was a complex puzzle with all clues hidden in the Inkwell Hyperfy space: http
   
   
 Carltarl made a great summary in the discord, so I'm using mostly  that here and adding the solutions we found.  
-Mission 6 sheet with clues we found: [SOS Mission 6 Sheet](https://docs.google.com/spreadsheets/d/1L1URng_KEsuzt65PNo-5qnREarlMn5KonxjVQr3ceUY/edit?usp=sharing)
+Mission 6 sheet with clues we found: [SOS Mission 6 Sheet](https://docs.google.com/spreadsheets/d/1L1URng_KEsuzt65PNo-5qnREarlMn5KonxjVQr3ceUY/edit?usp=sharing), explanations below
 <br><br>
 
 ### Wings
