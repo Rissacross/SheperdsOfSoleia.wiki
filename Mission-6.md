@@ -12,14 +12,14 @@
 Mission 6 was a faction mission, which we had to solve together.  
 It was a complex puzzle with all clues hidden in the Inkwell Hyperfy space: https://hyperfy.io/inkwell/dayzero  
   
-Carltarl made a great summary in the discord, so I'm using that here and adding the solutions we found.
+Carltarl made a great summary in the discord, so I'm using mostly  that here and adding the solutions we found.
 
 ### There were 20 Book Pages
 12  from book on lectern in main room: Click book, see page on lectern on the other side of the room.  Clock was clue that they changed every 5 minutes.  
 7 from alcoves that were token gated to different Broker Talent/Mech Model icons: Having correct broker & talent brought you to a hidden room with a book you could click. There was no Nexus Mech required, highest was Lupis.  
 1 from being killed in PvP match. Showed on lectern in main room after dying.
 
-### Three were 50 Talent icons
+### There were 50 Talent icons
 12 on pedestals in center of room  
 38 in bookcases on 1st and 2nd floor  
 Each provided a set of word pairs  
