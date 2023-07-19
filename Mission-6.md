@@ -2,8 +2,8 @@
   
 # Short Version / Speedrun
 
-1) Open Mission 6 in bracer, click on "Find the Veiled Volumes"
-2) Click on "check" and enter the code "ORIGIN CODE HIDES TRUTH". Done.
+1. Open Mission 6 in bracer, click on "Find the Veiled Volumes"
+2. Click on "check" and enter the code "ORIGIN CODE HIDES TRUTH". Done.
 
 # Long Version with explanation
 
