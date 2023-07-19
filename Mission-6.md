@@ -45,8 +45,9 @@ Carltarl made a great summary in the discord, so I'm using mostly  that here and
 * This gave you link to book text (Aristotle) so you could more easily find the word pairs on a page.
 
 ### Sword
-* Alcove with Enforcer, Mercenary, Assassin and Samuri Talents had sword on pedestal  
-* Clicking enabled PvP enable option by talking to Librarian NPC in main room
+* Alcove with Enforcer, Mercenary, Assassin and Samuri Talents had sword on pedestal, equip it 
+* When sword is equipped, talk to Librarian NPC in main room to enable pvp
+* Now you can get killed for the finale solve
 
 ### Final Solve
 * When someone was killed in PVP it unlocked the finale option when talking to Librarian NPC about Veiled Volumes  
