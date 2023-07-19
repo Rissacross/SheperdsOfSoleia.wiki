@@ -9,6 +9,7 @@
 
 Mission 6 was a faction mission, which we had to solve together.  
 It was a complex puzzle with all clues hidden in the Inkwell Hyperfy space: https://hyperfy.io/inkwell  
+Mission 6 sheet with clues we found: [SOS Mission 6 Sheet](https://docs.google.com/spreadsheets/d/1L1URng_KEsuzt65PNo-5qnREarlMn5KonxjVQr3ceUY/edit?usp=sharing)
 <br>  
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/3cdb9d45-2f6f-40ac-b553-e0e1f9fd8039" width="600"><br>  
 <br>  
