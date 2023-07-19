@@ -17,6 +17,7 @@ Carltarl made a great summary in the discord, so I'm using mostly  that here and
 ### There were 20 Book Pages
 12  from book on lectern in main room: Click book, see page on lectern on the other side of the room.  Clock was clue that they changed every 5 minutes.  
 7 from alcoves that were token gated to different Broker Talent/Mech Model icons: Having correct broker & talent brought you to a hidden room with a book you could click. There was no Nexus Mech required, highest was Lupis.  
+You can see what we found in the hidden rooms here: [Alcoves/ Hidden Roms List](https://docs.google.com/spreadsheets/d/1L1URng_KEsuzt65PNo-5qnREarlMn5KonxjVQr3ceUY/edit#gid=1752768108)
 1 from being killed in PvP match. Showed on lectern in main room after dying.
 
 ### There were 50 Talent icons
@@ -30,9 +31,9 @@ Rest of Talents were duplicate mixings of those word pairs
 Each word pair was only found on a single page of the book
 Draw lines between each word pair on the book page
 multiple lines turned into visual letters
-Each Book Page had a letter, so the code was 20 characters
-You can see how we put this together here: https://docs.google.com/spreadsheets/d/1-pdOxm-n7rQnOFk0slPBL8ydIr_6Ztvt8t9gu95-iyA/edit#gid=238654244
-All the word pairs can be found in the other tabs of the sheet. 
+Each Book Page had a letter, so the code was 20 characters, the finally book code was "OJPKZ NJOVL LZDLS LYYKH"
+You can see how we put this together here: [Word Pairs on Pages](https://docs.google.com/spreadsheets/d/1-pdOxm-n7rQnOFk0slPBL8ydIr_6Ztvt8t9gu95-iyA/edit#gid=238654244)
+All the word pairs and where we found them can be found in the other tabs of the sheet. 
 
 ### Wings
 When entering the world you couldn't fly.  
@@ -48,15 +49,16 @@ Alcove with Enforcer, Mercenary, Assassin and Samuri Talents had sword on pedest
 Clicking enabled PvP enable option by talking to Librarian NPC in main room
 
 ### Final Solve
-When someone was killed in PVP it unlocked the finale  
-Option when talking to Librarian NPC about Veiled Volumes  
-Alexandria Key on 39th bookcase  
-Enter 20 character code from book, taken to final hidden room  
-Click book on pedestal, get clue to use vigenere cipher with a keyword for final answer  
-Use final answer in Bracer  
+* When someone was killed in PVP it unlocked the finale option when talking to Librarian NPC about Veiled Volumes  
+* There was a Alexandria Key on 39th bookcase, click on that
+* Enter 20 character code from book "OJPKZ NJOVL LZDLS LYYKH", taken to final hidden room  
+* Click book on pedestal, get clue to use vigenere cipher with a keyword for final answer. 
+* The vigenere key was the name of the broker on the picture "Ashera"
+* Use "Ashera" as vigenere key on book code ""OJPKZ NJOVL LZDLS LYYKH", you can use a site like this as help: ["Vigenere Cipher Tool"](https://www.dcode.fr/vigenere-cipher)
+* Gives the final code ""ORIGIN CODE HIDES TRUTH", use in the bracer. 
   
   
-And here is the cleaned up google sheet with all the clues in detail:
+And here one more time the cleaned up google sheet with all the clues:
 https://docs.google.com/spreadsheets/d/1-pdOxm-n7rQnOFk0slPBL8ydIr_6Ztvt8t9gu95-iyA/edit?usp=sharing  
 
   
