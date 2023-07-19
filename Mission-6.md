@@ -54,7 +54,7 @@ Clicking enabled PvP enable option by talking to Librarian NPC in main room
 * Enter 20 character code from book "OJPKZ NJOVL LZDLS LYYKH", taken to final hidden room  
 * Click book on pedestal, get clue to use vigenere cipher with a keyword for final answer. 
 * The vigenere key was the name of the broker on the picture "Ashera"
-* Use "Ashera" as vigenere key on book code ""OJPKZ NJOVL LZDLS LYYKH", you can use a site like this as help: ["Vigenere Cipher Tool"](https://www.dcode.fr/vigenere-cipher)
+* Use "Ashera" as vigenere key on book code ""OJPKZ NJOVL LZDLS LYYKH", use a site like this as help: ["Vigenere Cipher Tool"](https://www.dcode.fr/vigenere-cipher)
 * Gives the final code ""ORIGIN CODE HIDES TRUTH", use in the bracer. 
   
   
