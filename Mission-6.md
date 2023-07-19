@@ -10,7 +10,7 @@
 Mission 6 was a faction mission, which we had to solve together.  
 It was a complex puzzle with all clues hidden in the Inkwell Hyperfy space: https://hyperfy.io/inkwell  
   
-<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/3cdb9d45-2f6f-40ac-b553-e0e1f9fd8039" width="500">  
+<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/3cdb9d45-2f6f-40ac-b553-e0e1f9fd8039" width="500"><br>  
   
   
   
