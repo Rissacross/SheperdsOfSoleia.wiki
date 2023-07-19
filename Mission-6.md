@@ -50,11 +50,10 @@ Clicking enabled PvP enable option by talking to Librarian NPC in main room
 
 ### Final Solve
 * When someone was killed in PVP it unlocked the finale option when talking to Librarian NPC about Veiled Volumes  
-* There was a Alexandria Key on 39th bookcase, click on that  
-<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/a75f20be-212d-4cf0-8a37-d701f3e6bd29" width="450">      
+* There was a Alexandria Key on 39th bookcase, click on that     
 * Enter 20 character code from book "OJPKZ NJOVL LZDLS LYYKH", taken to final hidden room  
 * Click book on pedestal, get clue to use vigenere cipher with a keyword for final answer. 
-* The vigenere key was the name of the broker on the picture "Ashera"
+* The vigenere key was the name of the broker on the picture "Ashera" since the clue said: "This broker is the key to a vignere cipher of the Book Code."
 * Use "Ashera" as vigenere key on book code ""OJPKZ NJOVL LZDLS LYYKH", use a site like this as help: ["Vigenere Cipher Tool"](https://www.dcode.fr/vigenere-cipher)
 * Gives the final code ""ORIGIN CODE HIDES TRUTH", use in the bracer. 
   
