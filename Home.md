@@ -8,12 +8,7 @@ Current faction deputies: Merk, Rissacross & Qwerty.
 
 
 ## Current Mission Status
-**Mission 6 has started!**  
-* It's a faction competition, we need everyone! 
-* For the most up to date info check the SOS discord channels.
-* Mission 6 wiki page is a work in progress.
-* A desktop computer is most likely gonna be needed to solve mission 6.
-
+We solved Mission 6, code for bracer is in the SOS-announce discord channel.
 
 ## Mission Guides
 (Spoilers ahead!)
