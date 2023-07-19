@@ -10,7 +10,7 @@ Current faction deputies: Merk, Rissacross & Qwerty.
 ## Current Mission Status
 All mission guides are up to date.   
   
-Next week is gonna be a more chill individual mission & celebration.
+Next week's mission 7 is gonna be a more chill individual mission & celebration.
 
 **Don't forget to finish all missions before missions end on the 31th July to get your rewards!**  
 Feel free to ask for help in the SOS discord channels.
