@@ -1,4 +1,4 @@
-**Type of Mission: Individual**
+**Type of Mission: Individual**  
 **Tools: Discord, Twitter**
 
 No puzzles in this mission, so down below are just the fastest ways to do all the tasks.  
