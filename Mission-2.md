@@ -1,4 +1,5 @@
 **Type of Mission: Faction Competition**  
+  
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/250a4583-d240-48ff-bdae-cc7854da823f" width="450">  
 
 
