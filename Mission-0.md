@@ -1,5 +1,5 @@
-Type of Mission: Individual  
-Tools: Discord, Twitter
+_Type of Mission: Individual  _
+_Tools: Discord, Twitter_
 
 No puzzles in this mission, so down below are just the fastest ways to do all the tasks.  
 Mission 0 is a bit tedious, it gets better after!
