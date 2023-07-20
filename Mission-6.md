@@ -1,3 +1,5 @@
+**Type of Mission: Individual**
+
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/357f0454-6be1-4866-9749-7d9c85c869b0" width="450">  
   
 # Short Version / Speedrun
