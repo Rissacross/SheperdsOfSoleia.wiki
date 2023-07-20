@@ -1,3 +1,5 @@
+**Type of Mission: Individual**  
+  
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/7922df3b-a84e-4e9a-8212-bbb0ce408f1c" width="450">  
   
 Mission 5 is really straightforward and easy, no puzzles. You only need to do the red missions and two of the four blue missions.  
