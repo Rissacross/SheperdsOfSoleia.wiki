@@ -1,3 +1,6 @@
+Type of Mission: Faction Competition
+Tools: Discord, Twitter, Monaverse, CB-Webseite
+
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/3d8ab334-48f9-404b-8e7f-3efd92c18c7e" width="450">  
   
 You need to do all red mission, but only two of the three blue missions.
