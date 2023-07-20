@@ -1,3 +1,5 @@
+**Type of Mission: Individual**  
+  
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/82a94224-ae86-4f11-9504-1ba39982418a" width="450">  
 
 
