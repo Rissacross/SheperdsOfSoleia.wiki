@@ -14,7 +14,7 @@
 * Upload Intel: comment one of those three Abyssia images under the linked tweet
 
 
-# Long version with explantions
+# Long version with explanations
 ## Fortify Hangout
 Just click “check”, we have already finished this as a faction.
 
