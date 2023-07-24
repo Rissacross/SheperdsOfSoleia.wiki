@@ -4,7 +4,7 @@
 
 
 # Short Version / Speedrun
-1) use the “/falloutfield” command in discord
+1) use the “/falloutfield” command in any CB discord channel
 2) click "unlock", enter “quantumstretch” as code
 3) click "use mech" or "use broker", you can pick any broker or mech you like
 3) click "solve" and enter "authoritysechodoesnotalwaysspeakthetruth"
