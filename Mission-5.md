@@ -25,6 +25,7 @@ Use PixieBolt to create an image of your faction leader, in our case that would 
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/0339bf76-a027-4da7-a023-9554d8eb3940" width="400"> 
 <img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/028a5fbc-d351-4f5d-bd5b-ab42219d0c94" width="350">  
   
+  
 Or you can using advanced promoting and enter:  
 "!dream [your prompt] --model cb-soleia"
 
