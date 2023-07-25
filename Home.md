@@ -13,7 +13,7 @@ Current faction deputies: Merk, Rissacross & Qwerty.
 Feel free to ask for help in the SOS discord channel.
 
 ## Mission Guides
-(Spoilers ahead!)
+
 * [Mission 0 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-0)
 * [Mission 1 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-1)
 * [Mission 2 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-2)
