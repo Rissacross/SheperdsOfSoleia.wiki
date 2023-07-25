@@ -6,7 +6,7 @@ Vote for your favorite beta world and reward.
   
 Every faction gets to claim rewards from one world. Since WAY won the faction competitions, they will get first choice and then we will get second choice. Rarity of rewards goes from left to right, which one you get depends on the number of brokers, mechs & collab items you hold.  
   
-<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/3a681522-d43f-423a-bed4-a7082ac1ad2e" width="4o0">  
+<img src="https://github.com/Rissacross/SheperdsOfSoleia/assets/136583271/3a681522-d43f-423a-bed4-a7082ac1ad2e" width="400">  
 
 
 
