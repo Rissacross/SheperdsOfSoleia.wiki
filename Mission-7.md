@@ -17,5 +17,5 @@ Fill out the feedback form.
 ## Attend Rave & Rendezvous Point
 
 Those can both be checked off, after those events happened.
-* Runway Rave on July 26th at 2pm CDT
-* Rendezvous Point July 27th at 11AM CT 
+* Runway Rave: on July 26th at 2pm CDT
+* Rendezvous Point: July 27th at 11AM CT 
