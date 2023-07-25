@@ -21,6 +21,7 @@ Feel free to ask for help in the SOS discord channel.
 * [Mission 4 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-4)
 * [Mission 5 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-5)
 * [Mission 6 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-6)
+* [Mission 7 Guide](https://github.com/Rissacross/SheperdsOfSoleia/wiki/Mission-7)
 
 ## Important Links
 * [Faction Hideout in Hyperfy](https://hyperfy.io/cyberbrokers-sos)
