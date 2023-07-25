@@ -16,7 +16,8 @@ Fill out the feedback form.
 
 ## Attend Rave & Rendezvous Point
 
-Those can both just be checked off. You do not have to attend those to finish the mission, but we would be happy to see as many of you as possible there!
+Those can both just be checked off.  
+You do not have to attend those to finish the mission, but we would be happy to see as many of you as possible there!
 * Runway Rave: on July 26th at 2pm CDT
 * Rendezvous Point: July 27th at 11AM CT  
   
